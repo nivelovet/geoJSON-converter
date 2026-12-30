@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "path_to_array": "features",
+      "geometry_rule": {
+        "mode": "geojson_geom",
+        "path": "geometry",
+        "order": "xy",
+        "source_crs": "auto"
+      },
+      "properties_rule": {
+        "mode": "from_properties",
+        "path": "properties"
+      }
+    }
+  ]
+}
